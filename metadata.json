@@ -1,0 +1,6 @@
+{
+  "name": "Stickman Battle",
+  "description": "A fast-paced 2D pixel art multiplayer stickman arena battle game with 12 fighters, 10 playable maps, real-time room codes, shop customization, and global leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
